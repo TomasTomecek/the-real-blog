@@ -24,7 +24,7 @@ id = "G-J1S1CFZG1B"
 [params]
   name = "Tomáš Tomeček"
   tagline = "tall software engineer"
-  description = "Technical blog. Read about Linux, Python, Containers, Red Hat, Fedora, tools."
+  description = "Technical blog. Read about Linux, Python, Containers, AI Agents, Red Hat, Fedora, tools, and software engineering."
   github = "TomasTomecek"
 [params.author]
   name = 'Tomas Tomecek'
