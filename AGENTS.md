@@ -10,6 +10,11 @@ Run `hugo` and check that it builds without errors. For a change to the theme
 and phone width: the home page, a post with code and pictures, Articles and a
 tag page.
 
+For screenshots and browser checks, build with `hugo -e development` or use
+`hugo server`, which defaults to that environment. A plain `hugo` build is the
+production one, and the theme loads Google Analytics only there, so pages
+opened from its output count as visits.
+
 CI (`.forgejo/workflows/hugo.yml`) runs the same build on every PR, with a
 pinned Hugo release; `netlify.toml` pins the same one for the live site. Netlify builds and deploys the site from `master` of the
 GitHub copy of this repo, so a merged post goes live once tt syncs `master`
