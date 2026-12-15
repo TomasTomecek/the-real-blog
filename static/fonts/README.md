@@ -10,3 +10,4 @@ The `@font-face` rules are in `assets/css/fonts.css`.
 | Literata | text | [SIL OFL 1.1](licenses/Literata-OFL.txt) |
 | Roboto Slab | titles and headings | [Apache 2.0](licenses/RobotoSlab-Apache-2.0.txt) |
 | JetBrains Mono | code, dates, navigation | [SIL OFL 1.1](licenses/JetBrainsMono-OFL.txt) |
+| IBM Plex Sans | sections an agent wrote itself (`.agent-part`) | [SIL OFL 1.1](licenses/IBMPlexSans-OFL.txt) |
