@@ -34,4 +34,4 @@ jobs:
           hugo version
 
       - name: Build the site
-        run: hugo
+        run: hugo --panicOnWarning

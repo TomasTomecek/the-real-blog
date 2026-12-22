@@ -1,0 +1,17 @@
+{{- /* Warn when pages spell the same tag differently in case. */ -}}
+{{- $seen := newScratch -}}
+{{- range sort .Site.Pages "Path" -}}
+  {{- $page := .Path -}}
+  {{- with .File -}}{{- $page = .Path -}}{{- end -}}
+  {{- range .Params.tags -}}
+    {{- $tag := . -}}
+    {{- $key := lower $tag -}}
+    {{- with $seen.Get $key -}}
+      {{- if ne .tag $tag -}}
+        {{- warnf "tag %q is spelled %q in %s and %q in %s" $key .tag .page $tag $page -}}
+      {{- end -}}
+    {{- else -}}
+      {{- $seen.Set $key (dict "tag" $tag "page" $page) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

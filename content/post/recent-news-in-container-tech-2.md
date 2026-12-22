@@ -2,7 +2,7 @@
 date = "2018-06-21T08:57:59+02:00"
 title = "Recent news in container tech: issue 2"
 draft = false
-tags = ["containers", "linux", "fedora"]
+tags = ["containers", "linux", "Fedora"]
 
 +++
 

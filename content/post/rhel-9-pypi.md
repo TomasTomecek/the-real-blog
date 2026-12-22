@@ -2,7 +2,7 @@
 title: "RHEL 9 and PyPI RPMs"
 date: 2022-06-14T08:00:00+01:00
 draft: false
-tags: ["RHEL", "Python", "PyPI", "Containers"]
+tags: ["RHEL", "python", "PyPI", "containers"]
 ---
 
 My colleague, [@FrostyX](https://frostyx.cz/), recently shared a Red Hat Developer article, [Thousands

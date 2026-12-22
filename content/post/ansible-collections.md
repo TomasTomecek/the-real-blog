@@ -2,7 +2,7 @@
 title: "Ansible Collections: init"
 date: 2020-05-05T09:45:50+02:00
 draft: false
-tags: ["Ansible", "Containers"]
+tags: ["ansible", "containers"]
 ---
 
 [sshnaidm](https://github.com/sshnaidm) gave me an [opportunity](https://github.com/containers/ansible-podman-collections/pull/28#issuecomment-623404209) to play with Ansible Collections today.
