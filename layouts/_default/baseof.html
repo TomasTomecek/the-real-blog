@@ -37,5 +37,6 @@
     <span>&copy; {{ now.Format "2006" }} {{ .Site.Params.name }} · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span>
     <span><a href="https://github.com/{{ .Site.Params.github }}">GitHub</a> · <a href="/index.xml">RSS</a></span>
   </footer>
+  {{- if .IsHome }}{{ partial "check-tag-case.html" . }}{{ end }}
 </body>
 </html>

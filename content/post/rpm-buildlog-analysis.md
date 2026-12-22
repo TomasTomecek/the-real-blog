@@ -2,7 +2,7 @@
 title= "Post-processing RPM build logs"
 date= 2022-12-09T10:00:00+01:00
 draft= false
-tags= ["rpm"]
+tags= ["RPM"]
 +++
 
 I'm so happy to write this article. With [Packit](https://packit.dev/) and

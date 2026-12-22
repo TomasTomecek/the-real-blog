@@ -2,7 +2,7 @@
 title: "Running Pulp operator in a local OpenShift cluster"
 date: 2023-02-27T15:00:00+01:00
 draft: false
-tags: [openshift, pulp]
+tags: [OpenShift, pulp]
 ---
 
 Today I am running [Pulp](https://pulpproject.org/) in [Openshift local](https://developers.redhat.com/products/openshift-local/overview) using the [pulp-operator](https://docs.pulpproject.org/pulp_operator/).

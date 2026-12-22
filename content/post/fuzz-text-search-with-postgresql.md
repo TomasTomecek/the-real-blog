@@ -1,5 +1,5 @@
 +++
-tags = ["postgresql"]
+tags = ["PostgreSQL"]
 date = "2015-03-15T00:00:00+02:00"
 title = "Fuzzy text search with trigrams in postgresql"
 

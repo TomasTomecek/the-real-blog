@@ -1,5 +1,5 @@
 +++
-tags = ["fedora", "linux"]
+tags = ["Fedora", "linux"]
 date = "2016-08-12T11:00:00+02:00"
 draft = false
 title = "Flock 2016: my notes"

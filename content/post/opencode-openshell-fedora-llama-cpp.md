@@ -2,7 +2,7 @@
 title: "Running opencode inside openshell on Fedora 44 with llama-cpp"
 date: "2026-06-23T20:00:00+02:00"
 draft: false
-tags: ["AI", "Agents", "Fedora", "Podman"]
+tags: ["AI", "Agents", "Fedora", "podman"]
 ---
 
 For quite some time I wanted to explore

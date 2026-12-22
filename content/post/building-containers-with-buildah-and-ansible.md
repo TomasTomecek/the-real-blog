@@ -1,7 +1,7 @@
 ---
 title: "Building Container Images with Buildah and Ansible"
 date: 2018-02-04T11:12:00+01:00
-tags: ["Ansible", "containers", "linux", "Fedora", "buildah"]
+tags: ["ansible", "containers", "linux", "Fedora", "buildah"]
 draft: false
 ---
 
